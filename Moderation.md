@@ -1,0 +1,28 @@
+# Guide for OrcaHello moderators
+
+## Overview
+
+Experts in killer whale bioacoustics collaborate to ensure that predictions from the OrcaHello real-time inference system are validated as efficiently as possible. The goal it to provide notifications Southern Resident Killer Whales are present near a monitored hydrophone as rapidly as possible, but also with high reliability (i.e. a false positive rate near zero). 
+
+## Moderation procedure
+
+This is the recommended procedure (to maximize reliability and minimize latency):
+
+1. As soon as possible after receiving a notification as a moderator, navigate to the moderator UI and authenticate.
+2. Review the most recent candidate(s), or -- if many false positives occurred recently -- sort to review the highest-confidence recent candidate.
+3. If you find a true positive, check "Yes"
+4. Add labels (using the procedure and standards described below)
+5. Add comments (a brief synopsis or notes beyond what the labels provide)
+6. Hit submit (which will issue a notification email to subscribers)
+
+## Labeling procedure
+
+* At a minimum for true positives, add pod(s) and any individuals known to be present (e.g. from visual IDs). Ideally, also label any call types that you recognize within the candidate.
+* For false positives, or for "unknown" candidates (for which you cannot confidently assign a sound source), add labels as you see fit. Ideally, any label you add will be consistent with [existing cloud of OrcaHello tags](https://aifororcas.azurewebsites.net/tags/curate) and any new labels that you create will aspire to be consistent with the annotation efforts of the broader Orcasound and bioacoustic communities.
+
+If you are unsure if a label exists yet for a particular sound, you can browse [existing OrcaHello tags](https://aifororcas.azurewebsites.net/Dashboard) and playback candidates of interest.
+
+## Volunteer to become a moderator
+
+If you're an expert at listening for orcas, we'd welcome your help as a moderator. We're particularly interested in moderators who live well beyond the Pacific time zone (so that you may respond when local moderators are asleep). At a minimum, you should be able to differentiate between Southern Resident and Bigg's killer whales, humpbacks, and other [common Salish Sea sounds](https://orcasound.net/learn). Ideally, you should be able to infer which SRKW pod is the source of calls, and be familiar with 5-10 of the most common calls in the SRKW repertoire.
+
