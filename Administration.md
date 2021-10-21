@@ -22,6 +22,24 @@ An overall responsibility of administrators is to monitor the costs of the OrcaH
 
 ## Common administrative tasks
 
+### Troubleshoot the live system
+
+1. Ensure the containers are running. (In Azure, view `container instances` -> look for something like `live-inference-system-aci-allhydrophones...` -> State should be `running` )
+
+2. Make sure Orcasound data is reaching the Azure blob (look in e.g. `livemlaudiospecstorage.blob.core.windows.net/audiowavs` )
+
+3. Check to see that new rows have recently been added to the CosmoDB database
+
+View Azure CosmoDB databases -> 
+
+Example queries:
+* SELECT * FROM c WHERE c.timestamp LIKE "%2021-10-02%"
+* SELECT * FROM c WHERE c.comments LIKE "%transients%" <- matches all records with comment that includes the string "transients"
+
+4. 
+
+
+
 ### Add new admin
 
 ### Restart ACI container(s)
