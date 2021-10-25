@@ -52,3 +52,37 @@ Example queries:
 
 ### Manage subscriber email list(s)
 
+## Machine learning processes
+
+### Access to High-Performance Computing (HPC) resources within Azure
+
+**Guidance from AI for Earth:**
+
+```
+You may now request GPU access for your Azure account using the following steps. As a courtesy, please
+only request the SKU/region you need and not ask for all SKUs/regions. Also, to fairly distribute the
+limited number of GPUs that AI for Earth has reserved for grantees, we are limiting each grantee access
+to only 12 additional cores of each SKU/region.
+1. Go to the Azure Portal: https://portal.azure.com
+2. Select Help + support
+3. Select New support request
+4. Select “Issue type” as "Service and subscription limits (quotas)" from the drop-down list
+5. Select the subscription ID (make sure it’s the Subscription that you sent to us for whitelisting)
+6. Quota type = Compute/VM (cores/vCPUs) subscription limit increases
+7. Change the Support Method as appropriate
+8. Set the Request Details for “Resource Manager” deployment model (the GPU SKUs are not
+deployable via the Classic deployment model)
+a. Select your Severity level,
+b. Select the Deployment model,
+c. Select the Location,
+d. Select SKU Family (multiple selections are possible),
+e. You can see the current quota limit,
+f. Fill the required new quota limit
+g. Click on “Save and continue”
+9. Verify contact info and click on " Next: Review + create " to generate a request.
+Please contact AI4EHelp@microsoft.com if you have any difficulties with requesting access.
+```
+
+### Re-training the OrcaHello model for SRKW calls
+
+ 
