@@ -63,6 +63,7 @@ You may now request GPU access for your Azure account using the following steps.
 only request the SKU/region you need and not ask for all SKUs/regions. Also, to fairly distribute the
 limited number of GPUs that AI for Earth has reserved for grantees, we are limiting each grantee access
 to only 12 additional cores of each SKU/region.
+
 1. Go to the Azure Portal: https://portal.azure.com
 2. Select Help + support
 3. Select New support request
@@ -80,6 +81,7 @@ e. You can see the current quota limit,
 f. Fill the required new quota limit
 g. Click on “Save and continue”
 9. Verify contact info and click on " Next: Review + create " to generate a request.
+
 Please contact AI4EHelp@microsoft.com if you have any difficulties with requesting access.
 ```
 
