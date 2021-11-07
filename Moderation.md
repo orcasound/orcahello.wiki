@@ -24,16 +24,29 @@ If you are unsure if a label exists yet for a particular sound, you can browse [
 
 ## Provide feedback as moderator
 
-### Creating Github issues (bugs and system problems)
+### Create Github issues (bugs and system problems)
 
 To efficiently improve the OrcaHello system, as a moderator you can create [Github issues in the aifororcas-livesystem repo](https://github.com/orcasound/aifororcas-livesystem/issues) for bugs or other problems you experience. For each issue, please use a label to characterize it for the dev team, e.g. "bug" (something's not working) and/or "moderatorportal."
 
-**Simple rules when deciding whether to file an issue:**
+
+**Simple rules when deciding whether to file an bug/issue:**
 
 * If there was ever an "event" with whales of any kind but you did not receive an email - please file an issue.
 * Create separate issues for separate hydrophones. For example, if on 11/2/21 there were 2 independent events on Bush Point and Port Townsend and you did not receive an email for either, please file 2 different issues. 
 * Create separate issues for different events happening on the same day. For example, if there were 2 different events -- one at 9 AM and one at 9 PM -- on the same hydrophone on the same day, file 2 separate issues.
-* When in doubt, file separate issues!
+* **When in doubt, file separate issues!**
+
+It is not useful to file new issues under existing issues unless we are sure that we have root-caused it correctly. This adds to confusion.
+
+What is useful when filing an issue is a full description of the bug with facts and pictures, minus any conjecture.
+
+We'll work on creating an issue template later, but for now consider including, at least:
+
+* Which hydrophone?
+* When did the KW event start?
+* When did the KW event end?
+* What was the nature of the event? Faint calls, killer whales/ humpback?
+* Was the container running? (If you have this info?)
 
 
 ### Feature requests and UX feedback
