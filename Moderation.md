@@ -22,6 +22,24 @@ This is the recommended procedure (to maximize reliability and minimize latency)
 
 If you are unsure if a label exists yet for a particular sound, you can browse [existing OrcaHello tags](https://aifororcas.azurewebsites.net/Dashboard) and playback candidates of interest.
 
+## Provide feedback as moderator
+
+### Creating Github issues (bugs and system problems)
+
+To efficiently improve the OrcaHello system, as a moderator you can create [Github issues in the aifororcas-livesystem repo](https://github.com/orcasound/aifororcas-livesystem/issues) for bugs or other problems you experience. For each issue, please use a label to characterize it for the dev team, e.g. "bug" (something's not working) and/or "moderatorportal."
+
+**Simple rules when deciding whether to file an issue:**
+
+* If there was ever an "event" with whales of any kind but you did not receive an email - please file an issue.
+* Create separate issues for separate hydrophones. For example, if on 11/2/21 there were 2 independent events on Bush Point and Port Townsend and you did not receive an email for either, please file 2 different issues. 
+* Create separate issues for different events happening on the same day. For example, if there were 2 different events -- one at 9 AM and one at 9 PM -- on the same hydrophone on the same day, file 2 separate issues.
+* When in doubt, file separate issues!
+
+
+### Feature requests and UX feedback
+
+You can also create issues with ideas for feature requests or enhancements to the existing moderator portal UI. Please use the "enhancement" label for these issues.
+
 ## Volunteer to become a moderator
 
 If you're an expert at listening for orcas, we'd welcome your help as a moderator. We're particularly interested in moderators who live well beyond the Pacific time zone (so that you may respond when local moderators are asleep). At a minimum, you should be able to differentiate between Southern Resident and Bigg's killer whales, humpbacks, and other [common Salish Sea sounds](https://orcasound.net/learn). Ideally, you should be able to infer which SRKW pod is the source of calls, and be familiar with 5-10 of the most common calls in the SRKW repertoire.
