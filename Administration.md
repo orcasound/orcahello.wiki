@@ -24,6 +24,18 @@ An overall responsibility of administrators is to monitor the costs of the OrcaH
 
 ### Troubleshoot the live system
 
+#### Triage checklist: ####
+
+1. Hydrophones are broken
+2. AWS buckets are not picking up audio correctly
+3. Inference system is broken
+4. Cosmos DB is broken
+5. Moderator portal is broken
+6. Notification system broken (Azure Functions)
+7. SendGrid broken
+
+#### Troubleshooting sub-steps for each level of triage ####
+
 1. Ensure the containers are running. (In Azure, view `container instances` -> look for something like `live-inference-system-aci-allhydrophones...` -> State should be `running` )
 
 2. Make sure Orcasound data is reaching the Azure blob (look in e.g. `livemlaudiospecstorage.blob.core.windows.net/audiowavs` )
@@ -37,8 +49,6 @@ Example queries:
 * SELECT * FROM c WHERE c.comments LIKE "%transients%" <- matches all records with comment that includes the string "transients"
 
 4. 
-
-
 
 ### Add new admin
 
