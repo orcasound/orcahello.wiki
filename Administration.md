@@ -9,6 +9,7 @@ The OrcaHello project is based in Azure and most of the communication about the 
 # Administrator handbook
 
 ## Overview of the system (last update 15 Oct 2021)
+
 Here is a schematic of the OrcaHello system: 
 
 ![OrcaHello schematic showing data flow through the machine learning pipeline to moderation & notification components.](https://github.com/orcasound/aifororcas-livesystem/blob/main/Docs/Images/SystemOverview.png)
