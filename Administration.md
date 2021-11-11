@@ -20,6 +20,25 @@ In a nutshell, some administration may be required for each pictured component o
 
 An overall responsibility of administrators is to monitor the costs of the OrcaHello system relative to the credits granted to the project by [Microsoft's AI for Earth program](https://www.microsoft.com/en-us/ai/ai-for-earth) via an Azure subscription.
 
+** Nov. 2021 admin focus: stabilizing deployment **
+
+Prakruti posed a key question: ** "What Azure service shall we use in the long-run?"**
+
+Michelle's initial suggestions of options (with pros / cons):
+
+1. Azure Container Instances (ACI)
+  * Pro: we're using it already
+  * Con: prone to failing frequently, no horizontal scalability (if/when we need it)
+2. Azure Kubernetes Service (AKS)
+  * Pro: horizontal scalability, declarative method allows for easy cluster migration/adding hydrophones, cheaper than ACI
+  * Con: need to manage cluster (K8s version upgrades), higher barrier to entry knowledge wise
+3. Virtual machines (VM)
+  * Pro: lowest bar to entry, cheapest option
+  * Con: managing VMs, no horizontal scalability
+4. Azure Container Apps 
+  * Pro: no need to maintain infrastructure, horizontal scalability
+  * Con: preview service (just announced), most expensive option
+
 ## Common administrative tasks
 
 ### Troubleshoot the live system
