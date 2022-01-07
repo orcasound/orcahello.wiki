@@ -8,7 +8,7 @@ Experts in killer whale bioacoustics collaborate to ensure that predictions from
 
 This is the recommended procedure (to maximize reliability and minimize latency):
 
-1. As soon as possible after receiving a notification as a moderator, navigate to the moderator UI and authenticate.
+1. As soon as possible after receiving a notification as a moderator, navigate to the [OrcaHello moderator UI](https://aifororcas.azurewebsites.net/) and authenticate.
 2. Review the most recent candidate(s), or -- if many false positives occurred recently -- sort to review the highest-confidence recent candidate.
 3. If you find a true positive, check "Yes"
 4. Add labels (using the procedure and standards described below)
