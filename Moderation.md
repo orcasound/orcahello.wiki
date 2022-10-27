@@ -2,7 +2,12 @@
 
 ## Overview
 
-Experts in killer whale bioacoustics collaborate to ensure that predictions from the OrcaHello real-time inference system are validated as efficiently as possible. The goal it to provide notifications Southern Resident Killer Whales are present near a monitored hydrophone as rapidly as possible, but also with high reliability (i.e. a false positive rate near zero). 
+Experts in killer whale bioacoustics collaborate to ensure that predictions from the OrcaHello real time inference system are validated as efficiently as possible. The goal it to provide notifications Southern Resident Killer Whales are present near a monitored hydrophone as rapidly as possible, but also with high reliability (i.e. a false positive rate near zero). 
+
+During beta testing in 2020-2022, the moderators were:
+1. David Bain
+2. Scott Veirs
+3. Val Veirs
 
 ## Moderation procedure
 
