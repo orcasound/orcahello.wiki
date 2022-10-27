@@ -1,14 +1,14 @@
 # Join the admin team!
 
-We welcome you help with administering the real-time inference system. If you'd like to get involved, please [check out the on-boarding info for the Orcasound open source community]() and let us know you'd like to help maintain the system.
+We welcome your help with administering the real-time inference system. If you'd like to get involved, please [check out the on-boarding info for the Orcasound open source community](https://github.com/orcasound) and let us know you'd like to help maintain the system as a devops volunteer.
 
-Once on-boarded, your first step will be to read the information in the wiki (here) and discuss any questions with existing administrators. Once you have a handle on how the system works, we can grant appropriate access to cloud-services so you can begin helping.
+Once on-boarded, your first step will be to read the information in this wiki and discuss any questions with existing administrators. Once you have a handle on how the system works, we can grant appropriate access to cloud-based services so you can begin helping.
 
-The OrcaHello project is based in Azure and most of the communication about the project occurs via Teams (default tools during Microsoft hackathons). Other aspects of Orcasound open source projects, including the management of the "swarm" of hydrophone nodes and the live-listening web app designed for community scientists, are deployed beyond Azure and are administered via general Orcasound communication tools. 
+The OrcaHello project is based in Azure and most of the communication about the project occurs in the Orcasound Slack year-round and via Teams during Microsoft hackathons. Other aspects of Orcasound open source projects, including the management of the "swarm" of hydrophone nodes and the live-listening web app designed for community scientists, are deployed beyond Azure and are administered via general Orcasound communication tools (Orcasound Slack, Github, and Trello). 
 
 # Administrator handbook
 
-## Overview of the system (last update 15 Oct 2021)
+## Overview of the system (last update 23 Sep 2022)
 
 Here is a schematic of the OrcaHello system: 
 
@@ -17,9 +17,14 @@ Here is a schematic of the OrcaHello system:
 In a nutshell, some administration may be required for each pictured component of OrcaHello:
 1. Pulling audio data streamed from Orcasound hydrophones as quickly as possible (involves coordination with the broader Orcasound administrative community);
 2. Predicting when orca calls occur in the data stream (involves keeping model running, strategizing with data scientists and working with moderators to improve models)
-3. Maintaining the databases and storage of model outputs (including training data from other Orcasound projects like the [Pod.Cast annotation tool]())
+3. Maintaining the databases and storage of model outputs (including training data from other Orcasound projects like the [Pod.Cast annotation tool](https://ai4orcas.net/portfolio/pod-cast-annotation-system/))
 
-An overall responsibility of administrators is to monitor the costs of the OrcaHello system relative to the credits granted to the project by [Microsoft's AI for Earth program](https://www.microsoft.com/en-us/ai/ai-for-earth) via an Azure subscription.
+An overall responsibility of administrators is to monitor the costs of the OrcaHello system. This was first done (2019-2022) to track usage of credits granted to the project by [Microsoft's AI for Earth program](https://www.microsoft.com/en-us/ai/ai-for-earth) via an Azure subscription sponsorship, first to Orca Conservancy, and later to the University of Washington's Detect2Protect initiative. In fall 2022, the AI for Earth program ended and all sponsorships expired on Oct 24, so now costs are monitored to ensure the Orcasound community can continue to fund OrcaHello through a pay-as-you-go subscription. 
+
+**Oct. 2022 admin focus: optimize system uptime, binary call classifier performance, and costs within AKS**
+
+
+## Archived notes
 
 **Nov. 2021 admin focus: stabilizing deployment**
 
@@ -40,6 +45,8 @@ Michelle's initial suggestions of options (with pros / cons):
   * Pro: no need to maintain infrastructure, horizontal scalability
   * Con: preview service (just announced), most expensive option
 
+In 2022, we transitioned to AKS in preparations for the fall/Oct annual hackathon.
+
 ## Common administrative tasks
 
 ### Troubleshoot the live system
@@ -48,10 +55,10 @@ Michelle's initial suggestions of options (with pros / cons):
 
 1. Hydrophones are broken
 2. AWS buckets are not picking up audio correctly
-3. Inference system is broken
+3. Inference system is broken (AKS + Azure storage)
 4. Cosmos DB is broken
 5. Moderator portal is broken
-6. Notification system broken (Azure Functions)
+6. Notification system is broken (Azure Functions)
 7. SendGrid broken
 
 #### Troubleshooting sub-steps for each level of triage ####
