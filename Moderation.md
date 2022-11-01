@@ -2,12 +2,27 @@
 
 ## Overview
 
-Experts in killer whale bioacoustics collaborate to ensure that predictions from the OrcaHello real time inference system are validated as efficiently as possible. The goal it to provide notifications Southern Resident Killer Whales are present near a monitored hydrophone as rapidly as possible, but also with high reliability (i.e. a false positive rate near zero). 
+Experts in killer whale bioacoustics collaborate to ensure that predictions from the OrcaHello real time inference system are validated as efficiently as possible. The goal is semi-automated notifications that Southern Resident Killer Whales are audible (and therefore inferred to be present near an Orcasound hydrophone) as rapidly as possible, but also with high reliability (i.e. a false positive rate near zero). 
 
 During beta testing in 2020-2022, the moderators were:
 1. David Bain
 2. Scott Veirs
 3. Val Veirs
+
+## Volunteer to become a moderator
+
+In 2023, we would like to add more moderators, ideally in a range of time zones around the globe. That way, if most of us are sleeping here in the Pacific Time zone, a domain expert on the other side of the planet might greatly reduce our collective response time! If you'd like to help, please read through the rest of this section and all of this wiki page first. Then send an email to info@orcasound.net or [join the Orcasound Slack](https://join.slack.com/t/orcasound/shared_invite/zt-bd1jk2q9-FjeWr3OzocDBwDgS0g1FdQ) to volunteer. 
+
+If you're an expert at listening for orcas, we'd welcome your help as a moderator. At a minimum, you should be able to differentiate between Southern Resident and Bigg's killer whales, humpbacks, and other [common Salish Sea sounds](https://orcasound.net/learn). Ideally, you should also be able to infer which pod is the source of SRKW calls, and be familiar with 5-10 of the most common calls in the SRKW repertoire.
+
+## Moderator onboarding
+
+As of late 2022, moderators are notified of recent detections via a Mailman discussion list. You can subscribe to this listserv here --
+[lists.orcasound.net/listinfo.cgi/orcahello-detection-orcasound.net](http://lists.orcasound.net/listinfo.cgi/orcahello-detection-orcasound.net)
+
+To moderate a candidate, you will need to be added as an OrcaHello moderator. An Orcasound administrator with Azure access can help do this for you.
+
+Anyone can receive these notification emails, but many of them are false positives, so if you aren't a moderator you may want to receive a daily digest, or you not want to subscribe at all. If you're interested in confirmed acoustic detections, you may instead want to subscribe via other [Orcasound notification channels](https://www.orcasound.net/subscribe/).
 
 ## Moderation procedure
 
@@ -57,8 +72,4 @@ We'll work on creating an issue template later, but for now consider including, 
 ### Feature requests and UX feedback
 
 You can also create issues with ideas for feature requests or enhancements to the existing moderator portal UI. Please use the "enhancement" label for these issues.
-
-## Volunteer to become a moderator
-
-If you're an expert at listening for orcas, we'd welcome your help as a moderator. We're particularly interested in moderators who live well beyond the Pacific time zone (so that you may respond when local moderators are asleep). At a minimum, you should be able to differentiate between Southern Resident and Bigg's killer whales, humpbacks, and other [common Salish Sea sounds](https://orcasound.net/learn). Ideally, you should be able to infer which SRKW pod is the source of calls, and be familiar with 5-10 of the most common calls in the SRKW repertoire.
 
