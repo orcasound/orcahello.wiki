@@ -89,6 +89,14 @@ Example queries:
 
 ### Manage subscriber email list(s)
 
+As of late 2022, the OrcaHello system sends emails to subscribers every time a moderator confirms a candidate contains at least one SRKW call. These emails are sent via SendGrid via a list maintained by Orcasound's administrator team. 
+
+One of the sendmail recipients is the orcahello-notifications listserv (Mailman-based email distribution listed via Orcasound's dreamhost.com account). The listserv is available at [http://lists.orcasound.net/listinfo.cgi/orcahello-notification-orcasound.net](http://lists.orcasound.net/listinfo.cgi/orcahello-notification-orcasound.net) where message history and subscriber lists are available along with un/subscription opportunities. 
+
+In the 2023 roadmap, raw and/or verified OrcaHello detections may be pushed to the [Acartia.io data cooperative](https://acartia.io). The Acartia.io API will thereafter provide programmatic access to machine and human acoustic detections, along with visual and other observations in real time, and thereby enable development of additional notifications schemes -- like geographic filters or temporal grouping, could be implemented.
+
+
+
 ## Machine learning processes
 
 ### Access to High-Performance Computing (HPC) resources within Azure
