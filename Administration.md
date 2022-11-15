@@ -86,7 +86,15 @@ Example queries:
 
 ### Add a moderator
 
+
+
 ### Manage moderator email list
+
+Moderators can be added/removed by an Orcasound Azure administrator from the SendGrid email list via Azure via this UI...
+
+<img width="1610" alt="Screen Shot 2022-11-15 at 2 44 48 PM" src="https://user-images.githubusercontent.com/14044595/202041306-ed2bfa43-3662-45a8-96f5-d3c4fb2643de.png">
+
+...however, to reduced SendGrid costs the preferred method in 2023 is to direct moderators to manage their subscription via the [OrcaHello moderator listserv](http://lists.orcasound.net/listinfo.cgi/orcahello-detection-orcasound.net). 
 
 ### Manage subscriber email list(s)
 
