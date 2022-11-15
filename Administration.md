@@ -18,6 +18,7 @@ In a nutshell, some administration may be required for each pictured component o
 1. Pulling audio data streamed from Orcasound hydrophones as quickly as possible (involves coordination with the broader Orcasound administrative community);
 2. Predicting when orca calls occur in the data stream (involves keeping model running, strategizing with data scientists and working with moderators to improve models)
 3. Maintaining the databases and storage of model outputs (including training data from other Orcasound projects like the [Pod.Cast annotation tool](https://ai4orcas.net/portfolio/pod-cast-annotation-system/))
+4. Maintaining the notification system(s)
 
 An overall responsibility of administrators is to monitor the costs of the OrcaHello system. This was first done (2019-2022) to track usage of credits granted to the project by [Microsoft's AI for Earth program](https://www.microsoft.com/en-us/ai/ai-for-earth) via an Azure subscription sponsorship, first to Orca Conservancy, and later to the University of Washington's Detect2Protect initiative. In fall 2022, the AI for Earth program ended and all sponsorships expired on Oct 24, so now costs are monitored to ensure the Orcasound community can continue to fund OrcaHello through a pay-as-you-go subscription. 
 
