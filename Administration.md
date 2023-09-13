@@ -1,28 +1,28 @@
 # Join the admin team!
 
-We welcome your help with administering the real-time inference system. If you'd like to get involved, please [check out the on-boarding info for the Orcasound open source community](https://github.com/orcasound) and let us know you'd like to help maintain the system as a devops volunteer.
+We welcome your help with administering the OrcaHello real-time inference system. If you'd like to get involved, please [check out the on-boarding info for the Orcasound open source community](https://github.com/orcasound) and let us know you'd like to help maintain the system as a devops volunteer.
 
 Once on-boarded, your first step will be to read the information in this wiki and discuss any questions with existing administrators. Once you have a handle on how the system works, we can grant appropriate access to cloud-based services so you can begin helping.
 
-The OrcaHello project is based in Azure and most of the communication about the project occurs in the Orcasound Slack year-round and via Teams during Microsoft hackathons. Other aspects of Orcasound open source projects, including the management of the "swarm" of hydrophone nodes and the live-listening web app designed for community scientists, are deployed beyond Azure and are administered via general Orcasound communication tools (Orcasound Slack, Github, and Trello). 
+The OrcaHello project is based in Azure and most of the communication about the project occurs in the Orcasound Slack year-round and via Teams during Microsoft hackathons. Other aspects of Orcasound open source projects, including the management of the "swarm" of hydrophone nodes and the live-listening web app designed for community scientists, are deployed beyond Azure and are administered via general Orcasound communication tools (Orcasound Slack, Github, and Trello). Both OrcaHello and the Orcasound web app draw raw audio data from S3 buckets.
 
 # Administrator handbook
 
-## Overview of the system (last update 23 Sep 2022)
+## Overview of the system (last update 13 Sep 2023)
 
 Here is a schematic of the OrcaHello system: 
 
 ![OrcaHello schematic showing data flow through the machine learning pipeline to moderation & notification components.](https://github.com/orcasound/aifororcas-livesystem/blob/main/Docs/Images/SystemOverview.png)
 
 In a nutshell, some administration may be required for each pictured component of OrcaHello:
-1. Pulling audio data streamed from Orcasound hydrophones as quickly as possible (involves coordination with the broader Orcasound administrative community);
+1. Pulling raw audio data streamed from Orcasound hydrophones as quickly as possible (involves coordination with the broader Orcasound administrative community);
 2. Predicting when orca calls occur in the data stream (involves keeping model running, strategizing with data scientists and working with moderators to improve models)
-3. Maintaining the databases and storage of model outputs (including training data from other Orcasound projects like the [Pod.Cast annotation tool](https://ai4orcas.net/portfolio/pod-cast-annotation-system/))
+3. Maintaining databases and storage of model outputs and resources (including training data from other Orcasound projects like the [Pod.Cast annotation tool](https://ai4orcas.net/portfolio/pod-cast-annotation-system/))
 4. Maintaining the notification system(s)
 
-An overall responsibility of administrators is to monitor the costs of the OrcaHello system. This was first done (2019-2022) to track usage of credits granted to the project by [Microsoft's AI for Earth program](https://www.microsoft.com/en-us/ai/ai-for-earth) via an Azure subscription sponsorship, first to Orca Conservancy, and later to the University of Washington's Detect2Protect initiative. In fall 2022, the AI for Earth program ended and all sponsorships expired on Oct 24, so now costs are monitored to ensure the Orcasound community can continue to fund OrcaHello through a pay-as-you-go subscription. 
+An overall responsibility of administrators is to monitor the costs of the OrcaHello system. This was first done (2019-2022) to track usage of credits granted to the project by [Microsoft's AI for Earth program](https://www.microsoft.com/en-us/ai/ai-for-earth) via an Azure subscription sponsorship, first to Orca Conservancy, and later to the University of Washington's Detect2Protect initiative. In fall 2022, the AI for Earth program ended and all sponsorships expired on Oct 24, so now costs are monitored to ensure the Orcasound community can continue to fund OrcaHello through a pay-as-you-go subscription (covered by Beam Reach . 
 
-**Oct. 2022 admin focus: optimize system uptime, binary call classifier performance, and costs within AKS**
+** Fall 2023 admin foci: quantify binary call classifier performance and fine-tune model(s); monitor costs as new nodes are added **
 
 
 ## Archived notes
