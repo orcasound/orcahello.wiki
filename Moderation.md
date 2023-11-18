@@ -4,7 +4,7 @@
 
 Experts in killer whale bioacoustics collaborate to ensure that predictions from the OrcaHello real time inference system are validated as efficiently as possible. The goal is semi-automated notifications that Southern Resident Killer Whales are audible (and therefore inferred to be present near an Orcasound hydrophone) as rapidly as possible, but also with high reliability (i.e. a false positive rate near zero). 
 
-During beta testing in 2020-2022, the moderators were:
+During beta testing in 2020-2023, the moderators were:
 1. David Bain
 2. Scott Veirs
 3. Val Veirs
@@ -40,7 +40,7 @@ This is the recommended procedure (to maximize reliability and minimize latency)
 * At a minimum for true positives, add pod(s) and any individuals known to be present (e.g. from visual IDs). Ideally, also label any call types that you recognize within the candidate.
 * For false positives, or for "unknown" candidates (for which you cannot confidently assign a sound source), add labels for at least one of the model predictions (to characterize what caused the false positives) and any other signals of interest you hear in the candidate. Ideally, any label you add will be consistent with [existing cloud of OrcaHello tags](https://aifororcas.azurewebsites.net/tags/curate) and any new labels that you create will aspire to be consistent with the annotation efforts of the broader Orcasound and bioacoustic communities (e.g onomatopoeic labels for humpback sounds).
 
-If you are unsure if a label exists yet for a particular sound, you can browse the [Orcasound signal dictionary for OrcaHello candidates](https://docs.google.com/spreadsheets/d/1pskIEYjIVQH0IPa10UBuAZHKaGsxs02_itSIZ1Z7oAw/edit#gid=540509845) (Google spreadsheet with ~100 tags in these broad classes: Biophony, Anthrophony, Geophony, General, and Systemic). To hear examples of particular sounds that have been labeled, browse the Tags section of the [OrcaHello Dashboard](https://aifororcas.azurewebsites.net/Dashboard) (takes a while to load). In the same spreadsheet, you will find other labels used by other annotation efforts, like [HALLO](https://orca.research.sfu.ca/) and the [BC Hydrophone Network](https://www.bcwhales.org/bchydrophonenetwork), with which Orcasound is coordinating in pursuit of common metadata and annotation standards for orca bioacoustics.
+If you are unsure if a label exists yet for a particular sound, you can browse the [Orcasound signal dictionary for OrcaHello candidates](https://docs.google.com/spreadsheets/d/1pskIEYjIVQH0IPa10UBuAZHKaGsxs02_itSIZ1Z7oAw/edit#gid=540509845) (Google spreadsheet with ~100 tags in these broad classes: Biophony, Anthrophony, Geophony, General, and Systemic). To hear examples of particular sounds that have been labeled, browse the Tags section of the [OrcaHello Dashboard](https://aifororcas.azurewebsites.net/Dashboard) (takes a while to load, especially if you filter for `All` time -- which you should to see all available samples for a particular tag ). In the same spreadsheet, you will find other labels used by other annotation efforts, like [HALLO](https://orca.research.sfu.ca/) and the [BC Hydrophone Network](https://www.bcwhales.org/bchydrophonenetwork), with which Orcasound is coordinating in pursuit of common metadata and annotation standards for orca bioacoustics.
 
 ## Provide feedback as moderator
 
