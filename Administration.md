@@ -84,6 +84,8 @@ Example queries:
 
 ### Add a hydrophone location
 
+After the 2024 hackathon improvements, this section of the guide could distill Michelle's step-by-step instructions shared in this [2023 Hackathon issue discussion of adding nodes to the ML pipeline](https://github.com/orcasound/aifororcas-livesystem/issues/128#issuecomment-1663050076).
+
 ### Add a moderator
 
 
